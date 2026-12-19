@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+rzp-key.csv
+*.csv
+serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# Python / PyCharm
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+*.log
